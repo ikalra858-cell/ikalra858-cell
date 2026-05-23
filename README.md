@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi 👋, I'm Isha Kalra
 
-<!--
-**ikalra858-cell/ikalra858-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student  
+🐍 Python Learner  
+🤖 Interested in AI/ML 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🌱 Currently learning Python & Data Structures  
+- 💻 Building small projects to improve my skills  
+- 🎯 Goal: Become an AI Engineer  
+- 📚 Interested in real-world problem solving  
+
+---
+
+## 🛠️ Skills
+
+- Python (Basics to Intermediate)  
+- Git & GitHub  
+- File Handling  
+- Problem Solving  
+
+---
+
+## 📂 Projects
+
+- Student Management System (Python CRUD project)  
+  👉 GitHub: https://github.com/ikalra858-cell/student-management-system
+
+---
+
+## 📈 Goals
+
+- Learn Machine Learning  
+- Build real-world projects  
+- Get internship experience  
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/ikalra858-cell  
+- LinkedIn: www.linkedin.com/in/ishakalra1403
+
+---
+
+⭐ Always learning, always improving.
